@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Инструкция ChatGPT Plus</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #eef4ff, #ffffff);
+      color: #172033;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 720px;
+      background: #ffffff;
+      border-radius: 28px;
+      padding: 42px 28px;
+      text-align: center;
+      box-shadow: 0 24px 70px rgba(15, 23, 42, 0.12);
+      border: 1px solid rgba(37, 99, 235, 0.14);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: 34px;
+      line-height: 1.2;
+      color: #0f172a;
+    }
+
+    p {
+      margin: 0 auto 14px;
+      max-width: 560px;
+      font-size: 17px;
+      line-height: 1.6;
+      color: #475569;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 16px 30px;
+      background: #2563eb;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 14px;
+      font-weight: 800;
+      font-size: 17px;
+      box-shadow: 0 12px 26px rgba(37, 99, 235, 0.28);
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    .small {
+      margin-top: 22px;
+      font-size: 14px;
+      color: #64748b;
+    }
+
+    iframe {
+      width: 100%;
+      height: 720px;
+      margin-top: 34px;
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      background: #f8fafc;
+    }
+
+    @media (max-width: 640px) {
+      .card { padding: 30px 18px; border-radius: 22px; }
+      h1 { font-size: 28px; }
+      iframe { height: 560px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">ChatGPT Plus · Инструкция</div>
+    <h1>🚀 Добро пожаловать!</h1>
+    <p>Спасибо за покупку. Ниже доступна инструкция по входу и использованию аккаунта.</p>
+    <p>Нажмите кнопку, чтобы открыть PDF в отдельной вкладке.</p>
+
+    <a class="btn" href="instruction.pdf" target="_blank" rel="noopener">📄 Открыть инструкцию</a>
+
+    <p class="small">Если PDF не открылся автоматически, нажмите кнопку выше.</p>
+
+    <iframe src="instruction.pdf" title="Инструкция PDF"></iframe>
+  </main>
+</body>
+</html>
